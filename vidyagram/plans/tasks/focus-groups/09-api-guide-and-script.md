@@ -1,6 +1,6 @@
 # API guide for the app team and test-env script
 
-Status: `ready-for-agent`
+Status: `done (237af0b; not merged)`
 **Type**: AFK
 **Blocked by**: 06
 **Repo**: system-brain
